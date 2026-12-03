@@ -6,8 +6,8 @@
 	<title>Seeds of Time</title>
 	
 <script type="module">
-import init, * as bindings from '/seeds-of-time/sot_client-d24f38851c272730.js';
-const wasm = await init({ module_or_path: '/seeds-of-time/sot_client-d24f38851c272730_bg.wasm' });
+import init, * as bindings from '/seeds-of-time/sot_client-42543775b0e26cd0.js';
+const wasm = await init({ module_or_path: '/seeds-of-time/sot_client-42543775b0e26cd0_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -20,7 +20,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 		html, body { margin: 0; height: 100%; overflow: hidden; background: #000; }
 		canvas#sot { display: block; width: 100vw; height: 100vh; outline: none; image-rendering: pixelated; }
 	</style>
-<link rel="modulepreload" href="/seeds-of-time/sot_client-d24f38851c272730.js" crossorigin="anonymous" integrity="sha384-/zLaSS5nEoeEGoMK9MbEqA7wDIaE4dpbVEmy9Adqp4Jiz2Ru17WsgTwqEAdmb+mH"><link rel="preload" href="/seeds-of-time/sot_client-d24f38851c272730_bg.wasm" crossorigin="anonymous" integrity="sha384-/D1r3tnU5XrgsVqlDlNkHmdwqgA9W4XJ71nhFtBh4VYLrKoqZaJhsiIDtBavQ4wa" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="/seeds-of-time/sot_client-42543775b0e26cd0.js" crossorigin="anonymous" integrity="sha384-dPOSJI2ixsBXJ4Tx0W4T0Dth62/XmK+IU1XrdTCF6tCxh0JHFylz+paCDsnsAWEZ"><link rel="preload" href="/seeds-of-time/sot_client-42543775b0e26cd0_bg.wasm" crossorigin="anonymous" integrity="sha384-DHverOovz1E0ABpZndiGzeKnCBlYQhl05RdnlreEU0VeFViiiH8e2PFdZwTeKL9Y" as="fetch" type="application/wasm"></head>
 <body>
 	<canvas id="sot" tabindex="0"></canvas>
 </body>
