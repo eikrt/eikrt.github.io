@@ -8,6 +8,12 @@ permalink: /games/
 
 
 
+## Seeds of Time
+
+Multiplayer roguelike in Rust: shared simultaneous turns, server-side field of view, data-driven creatures and learn-by-use skills. The browser build is the same client compiled to WebAssembly (wgpu: WebGPU, falling back to WebGL2). It joins a running server over a secure WebSocket: Connect, then add the server's address.
+
+[Play now!](/seeds-of-time/)
+
 ## Magical Depths
 
 Our FGJ2025 submission. Part of Global Game Jam.
